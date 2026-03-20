@@ -22,7 +22,6 @@ probability modelling.
 - Understanding natural gas price behaviour for financial modelling
 
 ### Task 2 — Credit Risk Modelling
-- Estimating loan default probability using quantitative frameworks
 - Building a predictive model to support data-driven lending decisions
 -  Applying quantitative analytical frameworks to estimate loan default probability
 
