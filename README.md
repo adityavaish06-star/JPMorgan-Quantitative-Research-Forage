@@ -24,7 +24,7 @@ probability modelling.
 ### Task 2 — Credit Risk Modelling
 - Estimating loan default probability using quantitative frameworks
 - Building a predictive model to support data-driven lending decisions
-- Applying analytical methods to classify borrower risk
+-  Applying quantitative analytical frameworks to estimate loan default probability
 
 ### Task 3 — Pricing a Commodity Storage Contract
 - Applying quantitative methods to price a derivative contract
@@ -35,7 +35,7 @@ probability modelling.
 ## Tools Used
 
 - **Microsoft Excel** — Data analysis and modelling
-- **Analytical Frameworks** — Quantitative risk assessment
+- **Financial modelling concepts** — Probability of default, risk scoring
 
 ---
 
